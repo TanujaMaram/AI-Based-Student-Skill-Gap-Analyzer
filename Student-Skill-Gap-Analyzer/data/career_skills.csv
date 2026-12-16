@@ -1,0 +1,87 @@
+career,skill,category,importance,demand_weight,role_description
+Python Developer,Python,Core Programming,Essential,10,Builds backend services automation scripts and APIs using Python.
+Python Developer,OOP & Design Patterns,Core Programming,Essential,9,Builds backend services automation scripts and APIs using Python.
+Python Developer,Data Structures & Algorithms,CS Fundamentals,Essential,9,Builds backend services automation scripts and APIs using Python.
+Python Developer,Git & GitHub,Tools & DevOps,Essential,9,Builds backend services automation scripts and APIs using Python.
+Python Developer,SQL,Databases,Essential,8,Builds backend services automation scripts and APIs using Python.
+Python Developer,REST APIs,Backend & Web,Essential,9,Builds backend services automation scripts and APIs using Python.
+Python Developer,Django,Frameworks & Libraries,Important,8,Builds backend services automation scripts and APIs using Python.
+Python Developer,FastAPI,Frameworks & Libraries,Important,8,Builds backend services automation scripts and APIs using Python.
+Python Developer,Pytest & Unit Testing,Testing & Quality,Important,8,Builds backend services automation scripts and APIs using Python.
+Python Developer,PostgreSQL,Databases,Important,7,Builds backend services automation scripts and APIs using Python.
+Python Developer,Docker,Tools & DevOps,Important,7,Builds backend services automation scripts and APIs using Python.
+Python Developer,Flask,Frameworks & Libraries,Recommended,7,Builds backend services automation scripts and APIs using Python.
+Python Developer,Linux & Command Line,Tools & DevOps,Recommended,6,Builds backend services automation scripts and APIs using Python.
+Python Developer,Virtual Environments & Packaging,Tools & DevOps,Recommended,6,Builds backend services automation scripts and APIs using Python.
+Java Developer,Java,Core Programming,Essential,10,Engineers enterprise backend applications microservices and scalable APIs with Java.
+Java Developer,OOP & Design Patterns,Core Programming,Essential,9,Engineers enterprise backend applications microservices and scalable APIs with Java.
+Java Developer,Data Structures & Algorithms,CS Fundamentals,Essential,9,Engineers enterprise backend applications microservices and scalable APIs with Java.
+Java Developer,Spring Boot,Frameworks & Libraries,Essential,9,Engineers enterprise backend applications microservices and scalable APIs with Java.
+Java Developer,SQL,Databases,Essential,8,Engineers enterprise backend applications microservices and scalable APIs with Java.
+Java Developer,REST APIs,Backend & Web,Essential,9,Engineers enterprise backend applications microservices and scalable APIs with Java.
+Java Developer,Git & GitHub,Tools & DevOps,Essential,9,Engineers enterprise backend applications microservices and scalable APIs with Java.
+Java Developer,Hibernate / JPA,Frameworks & Libraries,Important,8,Engineers enterprise backend applications microservices and scalable APIs with Java.
+Java Developer,Multithreading & Concurrency,Core Programming,Important,8,Engineers enterprise backend applications microservices and scalable APIs with Java.
+Java Developer,JUnit & Mockito,Testing & Quality,Important,8,Engineers enterprise backend applications microservices and scalable APIs with Java.
+Java Developer,Maven / Gradle,Tools & DevOps,Important,7,Engineers enterprise backend applications microservices and scalable APIs with Java.
+Java Developer,PostgreSQL,Databases,Important,7,Engineers enterprise backend applications microservices and scalable APIs with Java.
+Java Developer,Microservices Architecture,Backend & Web,Recommended,7,Engineers enterprise backend applications microservices and scalable APIs with Java.
+Java Developer,Docker,Tools & DevOps,Recommended,7,Engineers enterprise backend applications microservices and scalable APIs with Java.
+Data Analyst,SQL,Databases,Essential,10,Transforms raw data into actionable business insights dashboards and reports.
+Data Analyst,Python,Core Programming,Essential,9,Transforms raw data into actionable business insights dashboards and reports.
+Data Analyst,Excel & Spreadsheets,Analytics & BI,Essential,9,Transforms raw data into actionable business insights dashboards and reports.
+Data Analyst,Pandas,Data & ML,Essential,9,Transforms raw data into actionable business insights dashboards and reports.
+Data Analyst,Data Visualization (Matplotlib / Seaborn),Analytics & BI,Essential,9,Transforms raw data into actionable business insights dashboards and reports.
+Data Analyst,Power BI or Tableau,Analytics & BI,Essential,9,Transforms raw data into actionable business insights dashboards and reports.
+Data Analyst,Statistics & Probability,Math & Foundations,Essential,9,Transforms raw data into actionable business insights dashboards and reports.
+Data Analyst,Data Cleaning & Preprocessing,Data & ML,Essential,9,Transforms raw data into actionable business insights dashboards and reports.
+Data Analyst,NumPy,Data & ML,Important,8,Transforms raw data into actionable business insights dashboards and reports.
+Data Analyst,Exploratory Data Analysis (EDA),Data & ML,Important,8,Transforms raw data into actionable business insights dashboards and reports.
+Data Analyst,A/B Testing & Hypothesis Testing,Math & Foundations,Important,7,Transforms raw data into actionable business insights dashboards and reports.
+Data Analyst,PostgreSQL,Databases,Recommended,7,Transforms raw data into actionable business insights dashboards and reports.
+Data Analyst,Jupyter Notebooks,Tools & DevOps,Recommended,7,Transforms raw data into actionable business insights dashboards and reports.
+Data Analyst,Git & GitHub,Tools & DevOps,Recommended,6,Transforms raw data into actionable business insights dashboards and reports.
+Web Developer,HTML,Frontend & UI,Essential,10,Designs and builds responsive accessible interactive websites and web interfaces.
+Web Developer,CSS,Frontend & UI,Essential,10,Designs and builds responsive accessible interactive websites and web interfaces.
+Web Developer,JavaScript,Core Programming,Essential,10,Designs and builds responsive accessible interactive websites and web interfaces.
+Web Developer,Responsive Web Design,Frontend & UI,Essential,9,Designs and builds responsive accessible interactive websites and web interfaces.
+Web Developer,React,Frameworks & Libraries,Essential,9,Designs and builds responsive accessible interactive websites and web interfaces.
+Web Developer,Git & GitHub,Tools & DevOps,Essential,9,Designs and builds responsive accessible interactive websites and web interfaces.
+Web Developer,REST APIs & Fetch,Backend & Web,Essential,8,Designs and builds responsive accessible interactive websites and web interfaces.
+Web Developer,TypeScript,Core Programming,Important,8,Designs and builds responsive accessible interactive websites and web interfaces.
+Web Developer,Tailwind CSS,Frontend & UI,Important,8,Designs and builds responsive accessible interactive websites and web interfaces.
+Web Developer,Browser DevTools & Debugging,Testing & Quality,Important,8,Designs and builds responsive accessible interactive websites and web interfaces.
+Web Developer,Web Accessibility (a11y),Frontend & UI,Recommended,7,Designs and builds responsive accessible interactive websites and web interfaces.
+Web Developer,Next.js,Frameworks & Libraries,Recommended,7,Designs and builds responsive accessible interactive websites and web interfaces.
+Web Developer,Jest & Frontend Testing,Testing & Quality,Recommended,6,Designs and builds responsive accessible interactive websites and web interfaces.
+Web Developer,UI/UX Fundamentals,Frontend & UI,Recommended,6,Designs and builds responsive accessible interactive websites and web interfaces.
+Full Stack Developer,HTML,Frontend & UI,Essential,9,Develops complete end-to-end web applications spanning frontend UI backend APIs and databases.
+Full Stack Developer,CSS,Frontend & UI,Essential,9,Develops complete end-to-end web applications spanning frontend UI backend APIs and databases.
+Full Stack Developer,JavaScript,Core Programming,Essential,10,Develops complete end-to-end web applications spanning frontend UI backend APIs and databases.
+Full Stack Developer,React,Frameworks & Libraries,Essential,9,Develops complete end-to-end web applications spanning frontend UI backend APIs and databases.
+Full Stack Developer,Node.js & Express,Backend & Web,Essential,9,Develops complete end-to-end web applications spanning frontend UI backend APIs and databases.
+Full Stack Developer,SQL,Databases,Essential,9,Develops complete end-to-end web applications spanning frontend UI backend APIs and databases.
+Full Stack Developer,REST APIs,Backend & Web,Essential,9,Develops complete end-to-end web applications spanning frontend UI backend APIs and databases.
+Full Stack Developer,Git & GitHub,Tools & DevOps,Essential,9,Develops complete end-to-end web applications spanning frontend UI backend APIs and databases.
+Full Stack Developer,TypeScript,Core Programming,Important,8,Develops complete end-to-end web applications spanning frontend UI backend APIs and databases.
+Full Stack Developer,PostgreSQL,Databases,Important,8,Develops complete end-to-end web applications spanning frontend UI backend APIs and databases.
+Full Stack Developer,Authentication & Security (JWT / OAuth),Backend & Web,Important,8,Develops complete end-to-end web applications spanning frontend UI backend APIs and databases.
+Full Stack Developer,Docker,Tools & DevOps,Important,7,Develops complete end-to-end web applications spanning frontend UI backend APIs and databases.
+Full Stack Developer,Automated Testing,Testing & Quality,Important,7,Develops complete end-to-end web applications spanning frontend UI backend APIs and databases.
+Full Stack Developer,MongoDB,Databases,Recommended,7,Develops complete end-to-end web applications spanning frontend UI backend APIs and databases.
+Full Stack Developer,Cloud Deployment Basics,Tools & DevOps,Recommended,7,Develops complete end-to-end web applications spanning frontend UI backend APIs and databases.
+Machine Learning Engineer,Python,Core Programming,Essential,10,Builds trains evaluates and deploys predictive machine learning and AI models into production.
+Machine Learning Engineer,Scikit-learn,Data & ML,Essential,10,Builds trains evaluates and deploys predictive machine learning and AI models into production.
+Machine Learning Engineer,NumPy,Data & ML,Essential,9,Builds trains evaluates and deploys predictive machine learning and AI models into production.
+Machine Learning Engineer,Pandas,Data & ML,Essential,9,Builds trains evaluates and deploys predictive machine learning and AI models into production.
+Machine Learning Engineer,Statistics & Probability,Math & Foundations,Essential,9,Builds trains evaluates and deploys predictive machine learning and AI models into production.
+Machine Learning Engineer,Linear Algebra & Calculus,Math & Foundations,Essential,8,Builds trains evaluates and deploys predictive machine learning and AI models into production.
+Machine Learning Engineer,Data Cleaning & Feature Engineering,Data & ML,Essential,9,Builds trains evaluates and deploys predictive machine learning and AI models into production.
+Machine Learning Engineer,Model Evaluation & Validation,Data & ML,Essential,9,Builds trains evaluates and deploys predictive machine learning and AI models into production.
+Machine Learning Engineer,Deep Learning (PyTorch or TensorFlow),Data & ML,Essential,9,Builds trains evaluates and deploys predictive machine learning and AI models into production.
+Machine Learning Engineer,Git & GitHub,Tools & DevOps,Essential,8,Builds trains evaluates and deploys predictive machine learning and AI models into production.
+Machine Learning Engineer,Data Visualization (Matplotlib / Seaborn),Analytics & BI,Important,8,Builds trains evaluates and deploys predictive machine learning and AI models into production.
+Machine Learning Engineer,SQL,Databases,Important,8,Builds trains evaluates and deploys predictive machine learning and AI models into production.
+Machine Learning Engineer,MLOps & Model Deployment (FastAPI / Docker),Tools & DevOps,Important,8,Builds trains evaluates and deploys predictive machine learning and AI models into production.
+Machine Learning Engineer,Data Structures & Algorithms,CS Fundamentals,Important,8,Builds trains evaluates and deploys predictive machine learning and AI models into production.
+Machine Learning Engineer,Natural Language Processing (NLP),Data & ML,Recommended,7,Builds trains evaluates and deploys predictive machine learning and AI models into production.

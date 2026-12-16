@@ -1,0 +1,57 @@
+skill,resource_title,platform,resource_type,estimated_hours,difficulty,url
+Python,The Official Python Tutorial & Docs,Python.org,Official Docs,20,Beginner,https://docs.python.org/3/tutorial/
+OOP & Design Patterns,Refactoring Guru: Design Patterns & OOP,Refactoring Guru,Interactive Guide,18,Intermediate,https://refactoring.guru/design-patterns
+Data Structures & Algorithms,NeetCode / Visualgo DSA Practice,Visualgo & NeetCode,Interactive Practice,35,Intermediate,https://visualgo.net/en
+Git & GitHub,Git & GitHub Crash Course & Docs,freeCodeCamp / Git SCM,Hands-on Tutorial,8,Beginner,https://git-scm.com/book/en/v2
+SQL,SQLBolt Interactive SQL Lessons,SQLBolt,Interactive Course,12,Beginner,https://sqlbolt.com/
+REST APIs,RESTful API Design Guide,MDN & RESTfulAPI.net,Documentation,10,Beginner,https://restfulapi.net/
+Django,Django Girls & Official Django Tutorial,Django Project,Official Tutorial,22,Intermediate,https://docs.djangoproject.com/en/stable/intro/tutorial01/
+FastAPI,FastAPI Official User Guide,Tiangolo FastAPI,Official Docs,14,Intermediate,https://fastapi.tiangolo.com/tutorial/
+Pytest & Unit Testing,Pytest Official Getting Started,Pytest.org,Official Docs,8,Intermediate,https://docs.pytest.org/en/stable/getting-started.html
+PostgreSQL,PostgreSQL Tutorial & Exercises,PostgreSQLTutorial.com,Tutorial,14,Intermediate,https://www.postgresqltutorial.com/
+Docker,Docker Getting Started Workshop,Docker Docs,Hands-on Lab,12,Intermediate,https://docs.docker.com/get-started/
+Flask,Flask Official Quickstart & Mega-Tutorial,Pallets / Miguel Grinberg,Tutorial,12,Beginner,https://flask.palletsprojects.com/en/stable/quickstart/
+Linux & Command Line,The Linux Command Line & OverTheWire,LinuxCommand.org,Interactive Guide,10,Beginner,https://linuxcommand.org/lc3_learning_the_shell.php
+Virtual Environments & Packaging,Python Packaging & venv Guide,Python Packaging Authority,Official Docs,4,Beginner,https://packaging.python.org/en/latest/guides/installing-using-pip-and-virtual-environments/
+Java,MOOC.fi Java Programming I & II,University of Helsinki,Free Course,40,Beginner,https://java-programming.mooc.fi/
+Spring Boot,Spring Boot Official Guides,Spring.io,Official Guides,24,Intermediate,https://spring.io/guides
+Hibernate / JPA,Baeldung JPA & Hibernate Guide,Baeldung,Tutorial,14,Intermediate,https://www.baeldung.com/learn-jpa-and-hibernate
+Multithreading & Concurrency,Oracle Java Concurrency Tutorial,Oracle Docs,Official Docs,14,Advanced,https://docs.oracle.com/javase/tutorial/essential/concurrency/
+JUnit & Mockito,JUnit 5 User Guide & Mockito Docs,JUnit.org,Official Docs,10,Intermediate,https://junit.org/junit5/docs/current/user-guide/
+Maven / Gradle,Apache Maven in 5 Minutes & Guides,Apache Maven,Official Docs,6,Beginner,https://maven.apache.org/guides/getting-started/maven-in-five-minutes.html
+Microservices Architecture,Microservices.io Patterns & Spring Cloud,Microservices.io,Architecture Guide,18,Advanced,https://microservices.io/patterns/index.html
+Excel & Spreadsheets,Excel Exposure & Microsoft Excel Training,Microsoft Support,Video & Practice,12,Beginner,https://support.microsoft.com/en-us/excel
+Pandas,Kaggle Learn: Pandas Micro-Course,Kaggle Learn,Interactive Course,10,Beginner,https://www.kaggle.com/learn/pandas
+Data Visualization (Matplotlib / Seaborn),Kaggle Data Visualization & Matplotlib Tutorials,Kaggle Learn / Matplotlib,Interactive Course,10,Beginner,https://www.kaggle.com/learn/data-visualization
+Power BI or Tableau,Microsoft Learn: Power BI Data Analyst Path,Microsoft Learn,Free Learning Path,18,Beginner,https://learn.microsoft.com/en-us/training/powerplatform/power-bi
+Statistics & Probability,Khan Academy Statistics & Probability,Khan Academy,Video & Exercises,24,Beginner,https://www.khanacademy.org/math/statistics-probability
+Data Cleaning & Preprocessing,Kaggle Learn: Data Cleaning,Kaggle Learn,Interactive Course,8,Beginner,https://www.kaggle.com/learn/data-cleaning
+NumPy,NumPy Quickstart & Absolute Beginners Guide,NumPy.org,Official Docs,8,Beginner,https://numpy.org/doc/stable/user/absolute_beginners.html
+Exploratory Data Analysis (EDA),Exploratory Data Analysis with Python,freeCodeCamp,Hands-on Guide,12,Intermediate,https://www.freecodecamp.org/news/exploratory-data-analysis-with-python/
+A/B Testing & Hypothesis Testing,StatsQuest & Udacity Free A/B Testing Notes,StatQuest / Khan Academy,Video Series,10,Intermediate,https://www.khanacademy.org/math/statistics-probability/significance-tests-one-sample
+Jupyter Notebooks,Project Jupyter Getting Started,Jupyter.org,Official Docs,4,Beginner,https://docs.jupyter.org/en/latest/start/index.html
+HTML,MDN Learn HTML & freeCodeCamp Responsive Web,MDN Web Docs,Interactive Docs,10,Beginner,https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Structuring_content
+CSS,MDN Learn CSS & Flexbox Froggy,MDN Web Docs,Interactive Docs,14,Beginner,https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Styling_basics
+JavaScript,JavaScript.info Modern JS Tutorial,JavaScript.info,Interactive Book,30,Beginner,https://javascript.info/
+Responsive Web Design,freeCodeCamp Responsive Web Design Certification,freeCodeCamp,Free Certification,20,Beginner,https://www.freecodecamp.org/learn/2022/responsive-web-design/
+React,Official React Learn Tutorial,React.dev,Official Interactive,24,Intermediate,https://react.dev/learn
+REST APIs & Fetch,MDN Using the Fetch API,MDN Web Docs,Official Docs,6,Beginner,https://developer.mozilla.org/en-US/docs/Web/API/Fetch_API/Using_Fetch
+TypeScript,TypeScript Handbook for JS Programmers,TypeScriptLang.org,Official Docs,14,Intermediate,https://www.typescriptlang.org/docs/handbook/typescript-in-5-minutes.html
+Tailwind CSS,Tailwind CSS Official Documentation,TailwindLabs,Official Docs,8,Beginner,https://tailwindcss.com/docs/installation
+Browser DevTools & Debugging,Chrome DevTools Overview & Debugging,Chrome for Developers,Official Guide,6,Beginner,https://developer.chrome.com/docs/devtools/
+Web Accessibility (a11y),Web.dev Learn Accessibility,Google Web.dev,Free Course,8,Intermediate,https://web.dev/learn/accessibility
+Next.js,Next.js Official App Router Course,Vercel / Next.js,Interactive Course,16,Intermediate,https://nextjs.org/learn
+Jest & Frontend Testing,Jest & Testing Library Getting Started,Jestjs.io,Official Docs,10,Intermediate,https://jestjs.io/docs/getting-started
+UI/UX Fundamentals,Laws of UX & Google Material Design Guide,Laws of UX / Material,Design Guide,8,Beginner,https://lawsofux.com/
+Node.js & Express,The Odin Project: NodeJS & Express,The Odin Project,Free Curriculum,24,Intermediate,https://www.theodinproject.com/paths/full-stack-javascript/courses/nodejs
+Authentication & Security (JWT / OAuth),Auth0 & OWASP Cheat Sheet Series,OWASP,Security Guide,10,Intermediate,https://cheatsheetseries.owasp.org/
+Automated Testing,TestAutomationU Free Courses,Test Automation University,Free Courses,12,Intermediate,https://testautomationu.applitools.com/
+MongoDB,MongoDB University Free Courses,MongoDB University,Free Course,12,Beginner,https://learn.mongodb.com/
+Cloud Deployment Basics,Render / Fly.io & Cloud Foundations Free Guides,freeCodeCamp / Cloud Docs,Tutorial,10,Beginner,https://www.freecodecamp.org/news/tag/deployment/
+Scikit-learn,Scikit-learn User Guide & Tutorials,Scikit-learn.org,Official Docs,18,Intermediate,https://scikit-learn.org/stable/getting_started.html
+Linear Algebra & Calculus,3Blue1Brown Essence of Linear Algebra & Calculus,3Blue1Brown,Video Series,16,Intermediate,https://www.3blue1brown.com/topics/linear-algebra
+Data Cleaning & Feature Engineering,Kaggle Learn: Feature Engineering,Kaggle Learn,Interactive Course,10,Intermediate,https://www.kaggle.com/learn/feature-engineering
+Model Evaluation & Validation,Scikit-learn Model Evaluation & Cross-Validation,Scikit-learn.org,Official Docs,10,Intermediate,https://scikit-learn.org/stable/modules/model_evaluation.html
+Deep Learning (PyTorch or TensorFlow),PyTorch 60-Minute Blitz & Fast.ai,PyTorch / Fast.ai,Interactive Course,28,Intermediate,https://pytorch.org/tutorials/beginner/deep_learning_60min_blitz.html
+MLOps & Model Deployment (FastAPI / Docker),Made With ML: MLOps Course,Made With ML,Free Open Course,18,Advanced,https://madewithml.com/
+Natural Language Processing (NLP),Hugging Face NLP Course,Hugging Face,Free Interactive Course,20,Intermediate,https://huggingface.co/learn/nlp-course
